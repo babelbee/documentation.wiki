@@ -1,8 +1,11 @@
 This is a test if we can write parts of the guide in the GitHub wiki!
 
+
+
 # TODO
 
 * Check how images get included … especially if we would use this for "how to" step by step guides
+    it seems like this requires the image to first get uploaded..
 
 # Conclusions
 
